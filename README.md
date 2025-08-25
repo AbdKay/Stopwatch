@@ -39,7 +39,7 @@ overall design.
 
 ## 🎮 Live Demo
 
-[🔗 View Demo](https://your-live-demo-link.com)
+[🔗 View Demo](https://abdkay.github.io/Stopwatch/)
 
 ---
 
