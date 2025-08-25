@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stopwatch</title>
+
+    <!-- Font Awesome (CDN). Note: no integrity attribute to avoid SRI mismatch issues. -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1><i class="fa-regular fa-clock"></i> Stopwatch</h1>
+
+      <div class="display" aria-live="polite" aria-atomic="true">
+        <span id="hours">00</span>:<span id="minutes">00</span>:<span
+          id="seconds"
+          >00</span
+        >
+        <span class="ms">.<span id="centis">00</span></span>
+      </div>
+
+      <div class="controls">
+        <button id="start" class="primary" aria-label="Start or Pause">
+          <i class="fa-solid fa-play"></i><span>Start</span>
+        </button>
+        <button id="lap" aria-label="Add lap">
+          <i class="fa-solid fa-flag"></i><span>Lap</span>
+        </button>
+        <button id="reset" aria-label="Reset stopwatch">
+          <i class="fa-solid fa-rotate-left"></i><span>Reset</span>
+        </button>
+      </div>
+
+      <ul id="laps" class="laps" aria-label="Laps list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
